@@ -1,0 +1,6 @@
+p='/workspace/island-readers-sponsors/styles.css'; s=open(p).read()
+s=s.replace("white-space:normal;text-align:center;top:76%;max-width:92%}","white-space:normal;text-align:center;top:74%;width:88%;max-width:92%}")
+s=s.replace("  .ec-label{flex-basis:100%}\n","  .ec-label{flex-basis:100%;white-space:nowrap}\n")
+s=s.replace("  .endcard{aspect-ratio:4/3}","  .endcard{aspect-ratio:1/1}")
+open(p,'w').write(s)
+print(s.count("width:88%"), s.count("aspect-ratio:1/1"))
