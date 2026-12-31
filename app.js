@@ -73,15 +73,25 @@
     });
   });
 
-  /* ---------- Tier buttons preselect the form ---------- */
+  /* ---------- Path and tier buttons preselect the form ---------- */
+  var intentSelect = document.getElementById("fIntent");
   var tierSelect = document.getElementById("fTier");
+  function setSelect(select, want) {
+    if (!select || !want) return;
+    Array.prototype.forEach.call(select.options, function (o) {
+      if (o.text === want) select.value = o.value;
+    });
+  }
+  document.querySelectorAll("[data-intent]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      setSelect(intentSelect, a.getAttribute("data-intent"));
+    });
+  });
   document.querySelectorAll("[data-tier]").forEach(function (a) {
     a.addEventListener("click", function () {
       var want = a.getAttribute("data-tier").replace(/&amp;/g, "&");
-      if (!tierSelect) return;
-      Array.prototype.forEach.call(tierSelect.options, function (o) {
-        if (o.text === want) tierSelect.value = o.value;
-      });
+      setSelect(tierSelect, want);
+      setSelect(intentSelect, "Sponsor a school or district");
     });
   });
 
@@ -98,6 +108,7 @@
       var name = form.name.value.trim();
       var org = form.organization.value.trim();
       var email = form.email.value.trim();
+      var intent = intentSelect ? intentSelect.value : "";
       var tier = tierSelect ? tierSelect.value : "";
       var msg = form.note.value.trim();
       var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
@@ -105,11 +116,12 @@
       err.hidden = true;
 
       var lines = [
-        "Island Readers sponsor inquiry",
+        "Island Readers inquiry",
         "",
         "Name: " + name,
         "Business or Organization: " + (org || "(not given)"),
         "Email: " + email,
+        "I want to: " + intent,
         "Preferred Sponsor Option: " + tier,
         "Note: " + (msg || "(none)")
       ];
@@ -121,7 +133,7 @@
       confirmBox.hidden = false;
       confirmBox.focus();
 
-      var subject = "Sponsor inquiry: " + (org || name);
+      var subject = (intent || "Inquiry") + ": " + (org || name);
       window.location.href = "mailto:" + SPONSOR_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(summary);
     });
   }

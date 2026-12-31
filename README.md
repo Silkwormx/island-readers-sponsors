@@ -1,15 +1,16 @@
 # Island Readers Sponsors
 
-Standalone sponsor website for [Island Readers](https://islandreadersapp.com/), created by Justine Peters, a special education reading teacher in Okinawa. Island Readers was built to stay 100% free for every child, family, and classroom.
+Standalone sponsor website for [Island Readers](https://islandreadersapp.com/), created by Justine Peters, a special education reading teacher in Okinawa. Island Readers is a Science of Reading phonics program. Sponsors can purchase it for a school, district, classroom, or group of readers, and individuals can purchase it themselves.
 
 This is a **draft**. It is kept local for review and has not been published.
 
 ## What's on the page
-- Hero: "Open the door to reading for every child" with a 30-second commercial showcase frame
+- Hero: sponsor Island Readers for a school, district, classroom, or group of readers, or purchase it, with a 30-second commercial showcase frame
+- Two Ways In: Sponsor a school or district, and Purchase Island Readers. Both use the existing inquiry email.
 - What Island Readers Does: real screens from the live app (Stop 1 Today's Mission, Island Blending Board, Decodable Stories, Island Trail, Student and Teacher Mode)
 - What Being a Sponsor Looks Like: three tabbed mockups (commercial end card, Proud Sponsor badge, custom song commercial)
 - Sponsor Options: Monthly / One-Time toggle, three tiers, and a Community and Custom Sponsors note. Prices are draft suggestions.
-- Sponsor Readers Today: inquiry form that opens a prefilled email and shows a copyable summary. No backend, nothing stored.
+- Sponsor or Purchase: inquiry form that opens a prefilled email and shows a copyable summary. No backend, nothing stored.
 
 ## Files
 - `index.html`, `styles.css`, `app.js`
