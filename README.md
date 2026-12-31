@@ -1,6 +1,6 @@
 # Island Readers Sponsors
 
-Standalone sponsor website for [Island Readers](https://islandreadersapp.com/), created by Justine Peters, a special education reading teacher in Okinawa. Island Readers is a paid Science of Reading phonics program. Sponsors can purchase it for a school, district, classroom, or group of readers, and individuals can purchase it themselves.
+Standalone sponsor website for [Island Readers](https://islandreadersapp.com/), created by Justine Peters, a special education reading teacher in Okinawa. Island Readers is a Science of Reading phonics program. Sponsors can purchase it for a school, district, classroom, or group of readers, and individuals can purchase it themselves.
 
 This is a **draft**. It is kept local for review and has not been published.
 
